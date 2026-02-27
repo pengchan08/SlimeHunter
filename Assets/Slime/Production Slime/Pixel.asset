@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a97828d27f256b4fb651391f3cc483e, type: 3}
+  m_Name: Pixel
+  m_EditorClassIdentifier: 
+  slimeName: "\uD53D\uC140 \uC0DD\uC0B0 \uC2AC\uB77C\uC784"
+  slimeSprite: {fileID: 21300000, guid: 4f6284866904e38459705e74721deb1e, type: 3}
+  productionType: 1
+  baseCost: 200
+  isPurchased: 0
+  level: 1
+  maxLevel: 30
+  baseProductionAmount: 2
+  productionGrowthPercent: 5
+  upgradeCostMultiplier: 20
+  storedAmount: 0

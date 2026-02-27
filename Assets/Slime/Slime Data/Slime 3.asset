@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 864def53967a12c49bc41a1a903d6250, type: 3}
+  m_Name: Slime 3
+  m_EditorClassIdentifier: 
+  slimeName: "\uBAA8\uB798 \uC2AC\uB77C\uC784"
+  slimeSprite: {fileID: 21300000, guid: 4691805f9e73e5b409a9f68decb0fa98, type: 3}
+  maxHealth: 25
+  coinReward: 4
+  pixelReward: 4
+  expReward: 4
+  spawnPercent: 15
+  minLevel: 5
+  maxLevel: 50
+  idleAnimation: {fileID: 7400000, guid: a1cea3978c5e3724389ffc8383a0399f, type: 2}
+  number: 3
+  doubleHealthChance: 5
